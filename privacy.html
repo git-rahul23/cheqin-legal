@@ -1,64 +1,221 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cheqin Privacy Policy</title>
+  <title>Cheqin - Privacy Policy</title>
   <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
       background-color: #0b1120;
-      color: #e0e0e0;
-      margin: 0;
-      padding: 40px 20px;
-      display: flex;
-      justify-content: center;
-    }
-    .container {
-      max-width: 600px;
-      width: 100%;
-    }
-    .logo {
-      display: block;
-      width: 80px;
-      height: 80px;
-      border-radius: 18px;
-      margin: 0 auto 16px;
-    }
-    h1 {
-      text-align: center;
-      color: #ffffff;
-      font-size: 24px;
-      margin-bottom: 8px;
-    }
-    .date {
-      text-align: center;
-      color: #8899aa;
-      font-size: 14px;
-      margin-bottom: 32px;
-    }
-    p {
+      color: #c0c8d4;
       line-height: 1.7;
       font-size: 16px;
-      color: #c0c8d4;
+      padding: 0;
+    }
+
+    .page {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+    }
+
+    /* Header */
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .logo {
+      width: 72px;
+      height: 72px;
+      border-radius: 16px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      color: #ffffff;
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .subtitle {
+      color: #8899aa;
+      font-size: 14px;
+    }
+
+    .effective-date {
+      color: #8899aa;
+      font-size: 14px;
+      margin-top: 6px;
+    }
+
+    /* Navigation */
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      margin-bottom: 40px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #1a2333;
+    }
+
+    nav a {
+      color: #8899aa;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+
+    nav a:hover, nav a.active {
+      color: #5bbcf2;
+    }
+
+    /* Content */
+    h2 {
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: 600;
+      margin-top: 32px;
+      margin-bottom: 12px;
+    }
+
+    p {
       margin-bottom: 14px;
     }
+
     a {
       color: #5bbcf2;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul {
+      margin: 0 0 14px 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .contact-box {
+      background-color: #111b2e;
+      border: 1px solid #1a2333;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-top: 24px;
+    }
+
+    .contact-box p {
+      margin-bottom: 8px;
+    }
+
+    .contact-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid #1a2333;
+      text-align: center;
+      color: #556677;
+      font-size: 13px;
+    }
+
+    @media (max-width: 480px) {
+      .page { padding: 32px 18px 48px; }
+      h1 { font-size: 24px; }
+      h2 { font-size: 17px; }
+      nav { gap: 16px; }
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <img src="logo.png" alt="Cheqin Logo" class="logo">
-    <h1>Privacy Policy</h1>
-    <p class="date">Effective Date: February 23, 2026</p>
+  <div class="page">
+    <header class="header">
+      <img src="logo.png" alt="Cheqin App Icon" class="logo">
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">Cheqin - Daily Mood Tracker</p>
+      <p class="effective-date">Effective Date: March 7, 2026</p>
+    </header>
 
-    <p>Cheqin does not collect, store, or share any personal data.</p>
-    <p>All mood entries and activity remain stored locally on your device.</p>
-    <p>Cheqin does not use analytics, advertising, or third-party tracking.</p>
+    <nav>
+      <a href="support.html">Support</a>
+      <a href="privacy.html" class="active">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+    </nav>
 
-    <p>If you have questions, contact: <a href="mailto:swiftduo.dev@gmail.com">swiftduo.dev@gmail.com</a></p>
+    <section>
+      <h2>Introduction</h2>
+      <p>Rahul Rana ("we", "us", or "our") built Cheqin as a free app. This Privacy Policy explains how we handle information when you use Cheqin. We are committed to protecting your privacy.</p>
+    </section>
+
+    <section>
+      <h2>Data Collection</h2>
+      <p>Cheqin is designed with privacy in mind. We do <strong>not</strong> collect, transmit, or store any personal data on external servers. All mood entries, check-in history, and app preferences are stored locally on your device.</p>
+    </section>
+
+    <section>
+      <h2>Information Stored on Your Device</h2>
+      <p>The following data is stored locally on your device and never leaves it:</p>
+      <ul>
+        <li>Mood entries and check-in records</li>
+        <li>Any notes or tags you add to entries</li>
+        <li>App settings and preferences</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Analytics</h2>
+      <p>Cheqin may use Apple's built-in analytics services to collect anonymous, aggregated usage data such as crash reports and basic app usage statistics. This data cannot be used to identify you personally. You can opt out of sharing analytics data in your device's Settings under Privacy &amp; Security &gt; Analytics &amp; Improvements.</p>
+    </section>
+
+    <section>
+      <h2>Third-Party Services</h2>
+      <p>Cheqin does not integrate with third-party advertising networks, tracking services, or social media platforms. We do not sell, trade, or share your data with any third parties.</p>
+    </section>
+
+    <section>
+      <h2>Data Security</h2>
+      <p>Since all data remains on your device, it is protected by your device's built-in security features, including your passcode, Face ID, or Touch ID. We recommend keeping your device software up to date.</p>
+    </section>
+
+    <section>
+      <h2>Children's Privacy</h2>
+      <p>Cheqin does not knowingly collect personal information from children under 13. Since no data is collected or transmitted, the app does not pose a privacy risk to children.</p>
+    </section>
+
+    <section>
+      <h2>Data Deletion</h2>
+      <p>You can delete all your data at any time by deleting the Cheqin app from your device. Since no data is stored externally, uninstalling the app permanently removes all associated data.</p>
+    </section>
+
+    <section>
+      <h2>Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated effective date. We encourage you to review this page periodically.</p>
+    </section>
+
+    <section>
+      <h2>Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us.</p>
+      <div class="contact-box">
+        <p><strong>Email:</strong> <a href="mailto:swiftduo.dev@gmail.com">swiftduo.dev@gmail.com</a></p>
+        <p><strong>Developer:</strong> Rahul Rana</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Rahul Rana. All rights reserved.</p>
+      <p>Last updated: March 7, 2026</p>
+    </footer>
   </div>
 </body>
 </html>
